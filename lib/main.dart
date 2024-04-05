@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:netflix_clone/GettingStarted.dart';
-import 'package:netflix_clone/Login.dart';
 import 'package:netflix_clone/theme_data/AppButtonTheme.dart';
 
 main() {
